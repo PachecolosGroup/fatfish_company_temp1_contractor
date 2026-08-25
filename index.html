@@ -1,0 +1,3806 @@
+<title>Ridgeline Roofing</title>
+<meta
+  name="description"
+  content="Lifetime workmanship warranty roof replacement across the Kansas City metro. Free inspection, 0% financing, insurance claim help."
+/>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Public+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap"
+/>
+
+<style>
+  /* ============================================================
+   RIDGELINE ROOFING CO. — landing page de conversión
+   Paleta derivada de los materiales del oficio:
+   pizarra, hueso, cobre de tapajuntas y azul de tiza de trazo.
+   ============================================================ */
+
+  /* ---------- Tokens: tema claro (base) ---------- */
+  :root {
+    --bone: #f7f4ef;
+    --bone-2: #efeae2;
+    --bone-3: #e4ddd2;
+    --slate: #12181f;
+    --slate-2: #1b242e;
+    --slate-3: #2a3542;
+    --ink: #12181f;
+    --body: #4a5462;
+    --muted: #55606d;
+    --line: #ddd5c9;
+    --line-strong: #c6bcac;
+
+    --copper: #c2410c;
+    --copper-hi: #e2570f;
+    --copper-text: #a8380a;
+    --copper-soft: #fbe9de;
+    --chalk: #1b4d89;
+    --chalk-soft: #e4edf8;
+    --gold: #b4830e;
+    --go: #1f7a4d;
+
+    --surface: #ffffff;
+    --on-copper: #ffffff;
+    --on-slate: #f7f4ef;
+
+    --shadow-sm:
+      0 1px 2px rgba(18, 24, 31, 0.06), 0 2px 8px rgba(18, 24, 31, 0.05);
+    --shadow-md:
+      0 2px 4px rgba(18, 24, 31, 0.05), 0 12px 28px -10px rgba(18, 24, 31, 0.16);
+    --shadow-lg: 0 24px 60px -22px rgba(18, 24, 31, 0.34);
+
+    --r-sm: 4px;
+    --r-md: 8px;
+    --r-lg: 14px;
+
+    --pad-x: clamp(1.1rem, 4vw, 2.5rem);
+    --sec-y: clamp(3.4rem, 7vw, 6rem);
+    --max: 1200px;
+  }
+
+  /* ---------- Tokens: tema oscuro por preferencia del sistema ---------- */
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bone: #0e141a;
+      --bone-2: #151d25;
+      --bone-3: #1e2831;
+      --slate: #080c10;
+      --slate-2: #121a22;
+      --slate-3: #26313d;
+      --ink: #f4f1ec;
+      --body: #b8c2cd;
+      --muted: #8a96a3;
+      --line: #263039;
+      --line-strong: #36434f;
+
+      --copper: #e2570f;
+      --copper-hi: #f97316;
+      --copper-text: #f08a4b;
+      --copper-soft: #2c1710;
+      --chalk: #7fb0e8;
+      --chalk-soft: #16232f;
+      --gold: #e0b040;
+      --go: #4fb683;
+
+      --surface: #151d25;
+      --on-copper: #12100e;
+      --on-slate: #f4f1ec;
+
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+      --shadow-md:
+        0 2px 4px rgba(0, 0, 0, 0.4), 0 12px 28px -10px rgba(0, 0, 0, 0.7);
+      --shadow-lg: 0 24px 60px -22px rgba(0, 0, 0, 0.85);
+    }
+  }
+
+  /* ---------- Tokens: tema oscuro elegido explícitamente ---------- */
+  :root[data-theme="dark"] {
+    --bone: #0e141a;
+    --bone-2: #151d25;
+    --bone-3: #1e2831;
+    --slate: #080c10;
+    --slate-2: #121a22;
+    --slate-3: #26313d;
+    --ink: #f4f1ec;
+    --body: #b8c2cd;
+    --muted: #8a96a3;
+    --line: #263039;
+    --line-strong: #36434f;
+
+    --copper: #e2570f;
+    --copper-hi: #f97316;
+    --copper-text: #f08a4b;
+    --copper-soft: #2c1710;
+    --chalk: #7fb0e8;
+    --chalk-soft: #16232f;
+    --gold: #e0b040;
+    --go: #4fb683;
+
+    --surface: #151d25;
+    --on-copper: #12100e;
+    --on-slate: #f4f1ec;
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+    --shadow-md:
+      0 2px 4px rgba(0, 0, 0, 0.4), 0 12px 28px -10px rgba(0, 0, 0, 0.7);
+    --shadow-lg: 0 24px 60px -22px rgba(0, 0, 0, 0.85);
+  }
+
+  /* ---------- Base ---------- */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 108px;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bone);
+    color: var(--body);
+    font-family:
+      "Public Sans",
+      system-ui,
+      -apple-system,
+      "Segoe UI",
+      sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    margin: 0;
+    font-family: "Archivo", system-ui, sans-serif;
+    color: var(--ink);
+    line-height: 1.08;
+    letter-spacing: -0.022em;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  p {
+    margin: 0;
+  }
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+  a {
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--copper);
+    outline-offset: 3px;
+    border-radius: var(--r-sm);
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: var(--max);
+    margin-inline: auto;
+    padding-inline: var(--pad-x);
+  }
+
+  .skip {
+    position: absolute;
+    left: 1rem;
+    top: -100px;
+    z-index: 999;
+    background: var(--copper);
+    color: var(--on-copper);
+    padding: 0.8rem 1.2rem;
+    border-radius: var(--r-md);
+    font-weight: 700;
+    text-decoration: none;
+    transition: top 0.2s;
+  }
+  .skip:focus {
+    top: 1rem;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: "Spline Sans Mono", ui-monospace, monospace;
+    font-size: 0.74rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--copper-text);
+  }
+  .eyebrow::before {
+    content: "";
+    width: 20px;
+    height: 2px;
+    background: currentColor;
+    flex-shrink: 0;
+  }
+  /* Sobre fondo oscuro el cobre debe aclararse para mantener el contraste. */
+  .hero .eyebrow,
+  .sec-slate .eyebrow {
+    color: var(--copper-hi);
+  }
+  .hero-card .eyebrow,
+  .form-card .eyebrow {
+    color: var(--copper-text);
+  }
+
+  /* ---------- Botones ---------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    min-height: 52px;
+    padding: 0.85rem 1.6rem;
+    border: 2px solid transparent;
+    border-radius: var(--r-md);
+    font-family: "Archivo", sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+      background-color 0.18s ease,
+      border-color 0.18s ease,
+      color 0.18s ease,
+      transform 0.12s ease,
+      box-shadow 0.18s ease;
+  }
+  .btn:active {
+    transform: translateY(1px);
+  }
+  .btn svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+  }
+
+  .btn-primary {
+    background: var(--copper);
+    color: var(--on-copper);
+    box-shadow: var(--shadow-md);
+  }
+  .btn-primary:hover {
+    background: var(--copper-hi);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--line-strong);
+  }
+  .btn-outline:hover {
+    border-color: var(--copper);
+    color: var(--copper);
+  }
+
+  .btn-onslate {
+    background: transparent;
+    color: var(--on-slate);
+    border-color: rgba(247, 244, 239, 0.34);
+  }
+  .btn-onslate:hover {
+    border-color: var(--on-slate);
+    background: rgba(247, 244, 239, 0.08);
+  }
+
+  .btn-sm {
+    min-height: 42px;
+    padding: 0.5rem 1.05rem;
+    font-size: 0.9rem;
+  }
+  .btn-block {
+    width: 100%;
+  }
+  .btn-lg {
+    min-height: 60px;
+    font-size: 1.08rem;
+    padding: 1rem 2rem;
+  }
+
+  /* ---------- Barra de utilidad + cabecera (sticky conjunto) ---------- */
+  .stickytop {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .utilbar {
+    background: var(--slate);
+    color: var(--on-slate);
+    font-size: 0.86rem;
+    overflow: hidden;
+    max-height: 52px;
+    transition:
+      max-height 0.3s ease,
+      opacity 0.25s ease;
+  }
+  .stickytop.compact .utilbar {
+    max-height: 0;
+    opacity: 0;
+  }
+
+  .utilbar .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 52px;
+  }
+  .util-left {
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+  }
+  .util-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: rgba(247, 244, 239, 0.82);
+    white-space: nowrap;
+  }
+  .util-item svg {
+    width: 16px;
+    height: 16px;
+  }
+  .util-phone {
+    color: var(--on-slate);
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .util-phone svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+  .util-phone:hover {
+    color: var(--copper-hi);
+  }
+  .util-hide-sm {
+    display: inline-flex;
+  }
+
+  .masthead {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow-sm);
+  }
+  .masthead .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    min-height: 74px;
+  }
+
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    text-decoration: none;
+    flex-shrink: 0;
+  }
+  .logo-mark {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+  .logo-txt {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+  }
+  .logo-txt b {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: 1.12rem;
+    color: var(--ink);
+    letter-spacing: -0.03em;
+  }
+  .logo-txt span {
+    font-family: "Spline Sans Mono", monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .nav a {
+    padding: 0.55rem 0.8rem;
+    border-radius: var(--r-sm);
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--body);
+    text-decoration: none;
+    transition:
+      color 0.16s ease,
+      background-color 0.16s ease;
+  }
+  .nav a:hover {
+    color: var(--copper);
+    background: var(--copper-soft);
+  }
+
+  .head-cta {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .burger {
+    display: none;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    background: var(--bone-2);
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    cursor: pointer;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+  }
+  .burger span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: var(--ink);
+    transition:
+      transform 0.2s ease,
+      opacity 0.2s ease;
+  }
+  .burger[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .burger[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+  .burger[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    background: var(--slate);
+    color: var(--on-slate);
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  /* Textura de hileras de teja dibujada en CSS.
+   Sirve de fondo real hasta que se coloque la foto del proyecto. */
+  .hero-shingles {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-color: #0b1015;
+    background-image:
+      repeating-linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.085) 0 1px,
+        transparent 1px 118px
+      ),
+      repeating-linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.1) 0 2px,
+        rgba(0, 0, 0, 0.34) 2px 7px,
+        transparent 7px 62px
+      );
+    background-position:
+      0 0,
+      0 0;
+    opacity: 0.85;
+  }
+  .hero-wash {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(
+        120% 90% at 12% 8%,
+        rgba(226, 87, 15, 0.2),
+        transparent 58%
+      ),
+      linear-gradient(
+        180deg,
+        rgba(11, 16, 21, 0.55) 0%,
+        rgba(11, 16, 21, 0.9) 72%,
+        var(--slate) 100%
+      );
+  }
+
+  .hero .wrap {
+    padding-block: clamp(3rem, 8vw, 6.5rem) clamp(2.6rem, 6vw, 5rem);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.4rem;
+    align-items: center;
+  }
+
+  .hero h1 {
+    color: var(--on-slate);
+    font-size: clamp(2.6rem, 7vw, 4.9rem);
+    max-width: 15ch;
+    margin-top: 1.1rem;
+  }
+  .hero h1 .u {
+    color: var(--copper-hi);
+    text-decoration: underline;
+    text-decoration-thickness: 6px;
+    text-underline-offset: 8px;
+    text-decoration-color: rgba(226, 87, 15, 0.4);
+  }
+  .hero-sub {
+    max-width: 54ch;
+    margin-top: 1.3rem;
+    font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+    color: rgba(247, 244, 239, 0.84);
+  }
+  .hero-sub strong {
+    color: var(--on-slate);
+    font-weight: 600;
+  }
+
+  .hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 2rem;
+  }
+
+  .hero-micro {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin-top: 1.9rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(247, 244, 239, 0.16);
+    font-size: 0.89rem;
+    color: rgba(247, 244, 239, 0.72);
+  }
+  .hero-micro span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  .hero-micro svg {
+    width: 17px;
+    height: 17px;
+    color: var(--copper-hi);
+    flex-shrink: 0;
+  }
+
+  /* Tarjeta flotante de oferta dentro del hero */
+  .hero-card {
+    background: var(--surface);
+    color: var(--body);
+    border-radius: var(--r-lg);
+    padding: 1.6rem 1.5rem;
+    box-shadow: var(--shadow-lg);
+    border-top: 5px solid var(--copper);
+  }
+  .hero-card h2 {
+    font-size: 1.32rem;
+    margin-bottom: 0.3rem;
+  }
+  .hero-card .price {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: 2.9rem;
+    color: var(--copper);
+    line-height: 1;
+    letter-spacing: -0.03em;
+    margin-block: 0.6rem 0.2rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .hero-card ul {
+    list-style: none;
+    margin: 1rem 0 1.2rem;
+    padding: 0;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .hero-card li {
+    display: flex;
+    gap: 0.55rem;
+    font-size: 0.93rem;
+    align-items: flex-start;
+  }
+  .hero-card li svg {
+    width: 18px;
+    height: 18px;
+    color: var(--go);
+    flex-shrink: 0;
+    margin-top: 3px;
+  }
+  .hero-card .fine {
+    font-size: 0.75rem;
+    color: var(--muted);
+    margin-top: 0.8rem;
+    line-height: 1.45;
+  }
+
+  /* ---------- Barra de confianza ---------- */
+  .trustbar {
+    background: var(--bone-2);
+    border-block: 1px solid var(--line);
+  }
+  .trustbar .wrap {
+    padding-block: 1.5rem;
+  }
+  .trust-label {
+    font-family: "Spline Sans Mono", monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+    margin-bottom: 1.1rem;
+  }
+  .trust-strip {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem 2.4rem;
+  }
+  .trust-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    filter: grayscale(1);
+    opacity: 0.58;
+    transition:
+      opacity 0.2s ease,
+      filter 0.2s ease;
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+    text-transform: uppercase;
+  }
+  .trust-item:hover {
+    filter: grayscale(0);
+    opacity: 1;
+  }
+  .trust-item svg {
+    width: 26px;
+    height: 26px;
+    color: var(--chalk);
+    flex-shrink: 0;
+  }
+
+  /* ---------- Secciones genéricas ---------- */
+  .sec {
+    padding-block: var(--sec-y);
+  }
+  .sec-bone2 {
+    background: var(--bone-2);
+  }
+  .sec-slate {
+    background: var(--slate);
+    color: rgba(247, 244, 239, 0.8);
+  }
+  .sec-slate h2,
+  .sec-slate h3 {
+    color: var(--on-slate);
+  }
+
+  .sec-head {
+    max-width: 62ch;
+    margin-bottom: 2.6rem;
+  }
+  .sec-head.center {
+    margin-inline: auto;
+    text-align: center;
+  }
+  .sec-head.center .eyebrow {
+    justify-content: center;
+  }
+  .sec-head h2 {
+    font-size: clamp(1.95rem, 4vw, 2.9rem);
+    margin-top: 0.8rem;
+  }
+  .sec-head p {
+    margin-top: 0.9rem;
+    font-size: 1.06rem;
+    color: var(--muted);
+  }
+  .sec-slate .sec-head p {
+    color: rgba(247, 244, 239, 0.7);
+  }
+
+  /* ---------- Rejilla de servicios ---------- */
+  .svc-grid {
+    display: grid;
+    gap: 1.1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  }
+  .svc {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    padding: 1.6rem 1.5rem 1.4rem;
+    transition:
+      border-color 0.2s ease,
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+  .svc:hover {
+    border-color: var(--copper);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+  }
+  .svc-ico {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border-radius: var(--r-md);
+    margin-bottom: 1rem;
+    background: var(--copper-soft);
+    color: var(--copper);
+    border: 1px solid transparent;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+  }
+  .svc:hover .svc-ico {
+    background: var(--copper);
+    color: var(--on-copper);
+  }
+  .svc-ico svg {
+    width: 26px;
+    height: 26px;
+  }
+  .svc h3 {
+    font-size: 1.22rem;
+    margin-bottom: 0.45rem;
+  }
+  .svc p {
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  .svc-link {
+    margin-top: auto;
+    padding-top: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--copper-text);
+    text-decoration: none;
+  }
+  .svc-link svg {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.18s ease;
+  }
+  .svc-link:hover svg {
+    transform: translateX(4px);
+  }
+
+  /* ---------- Por qué nosotros + contadores ---------- */
+  .why-grid {
+    display: grid;
+    gap: 2rem 1.8rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  }
+  .why-col h3 {
+    font-size: 1.12rem;
+    margin-bottom: 0.55rem;
+  }
+  .why-ico {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: var(--r-md);
+    margin-bottom: 0.9rem;
+    background: rgba(127, 176, 232, 0.16);
+    color: var(--chalk);
+  }
+  .sec-slate .why-ico {
+    background: rgba(127, 176, 232, 0.14);
+    color: #9cc4ee;
+  }
+  .why-ico svg {
+    width: 23px;
+    height: 23px;
+  }
+  .why-col ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.45rem;
+  }
+  .why-col li {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 0.92rem;
+    align-items: flex-start;
+  }
+  .why-col li svg {
+    width: 16px;
+    height: 16px;
+    color: var(--copper-hi);
+    flex-shrink: 0;
+    margin-top: 4px;
+  }
+
+  .counters {
+    display: grid;
+    gap: 1px;
+    grid-template-columns: repeat(auto-fit, minmax(min(50%, 180px), 1fr));
+    margin-top: 3.4rem;
+    background: rgba(247, 244, 239, 0.14);
+    border: 1px solid rgba(247, 244, 239, 0.14);
+    border-radius: var(--r-lg);
+    overflow: hidden;
+  }
+  .counter {
+    background: var(--slate);
+    padding: 1.6rem 1.2rem;
+    text-align: center;
+  }
+  .counter .n {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: clamp(2.2rem, 5vw, 3.1rem);
+    line-height: 1;
+    color: var(--copper-hi);
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+  }
+  .counter .l {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.82rem;
+    color: rgba(247, 244, 239, 0.66);
+    letter-spacing: 0.02em;
+  }
+
+  /* ---------- Proceso ---------- */
+  .steps {
+    display: grid;
+    gap: 1.4rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    counter-reset: s;
+  }
+  .step {
+    position: relative;
+    padding-top: 1.6rem;
+    border-top: 3px solid var(--line-strong);
+    transition: border-color 0.2s ease;
+  }
+  .step:hover {
+    border-top-color: var(--copper);
+  }
+  .step-n {
+    display: inline-grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    margin-bottom: 0.95rem;
+    border-radius: 50%;
+    background: var(--copper);
+    color: var(--on-copper);
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: 1.2rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .step h3 {
+    font-size: 1.22rem;
+    margin-bottom: 0.5rem;
+  }
+  .step p {
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  .step .when {
+    display: inline-block;
+    margin-top: 0.8rem;
+    font-family: "Spline Sans Mono", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--chalk);
+    background: var(--chalk-soft);
+    padding: 0.25rem 0.6rem;
+    border-radius: var(--r-sm);
+  }
+
+  /* ---------- Testimonios ---------- */
+  .rating-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.75rem 1.15rem;
+    margin-bottom: 2rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-sm);
+  }
+  .rating-badge .score {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: 2rem;
+    color: var(--ink);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .rating-badge .meta {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.35;
+  }
+  .stars {
+    display: inline-flex;
+    gap: 2px;
+    color: var(--gold);
+  }
+  .stars svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .tst-grid {
+    display: grid;
+    gap: 1.1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  }
+  .tst {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    padding: 1.5rem;
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+  .tst:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+  }
+  .tst blockquote {
+    margin: 0.9rem 0 0;
+    font-size: 0.98rem;
+    color: var(--body);
+  }
+  .tst blockquote strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .tst-who {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin-top: 1.3rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--line);
+  }
+  .tst-av {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: var(--bone-3);
+    color: var(--ink);
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+  }
+  .tst-who b {
+    display: block;
+    font-size: 0.92rem;
+    color: var(--ink);
+    font-family: "Archivo", sans-serif;
+  }
+  .tst-who span {
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .tst-tag {
+    margin-left: auto;
+    font-family: "Spline Sans Mono", monospace;
+    font-size: 0.66rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--go);
+    white-space: nowrap;
+  }
+
+  /* ---------- Banner de financiamiento ---------- */
+  .finance {
+    background: var(--copper);
+    color: var(--on-copper);
+    position: relative;
+    overflow: hidden;
+  }
+  .finance::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: repeating-linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.07) 0 2px,
+      transparent 2px 54px
+    );
+    pointer-events: none;
+  }
+  .finance .wrap {
+    position: relative;
+    padding-block: clamp(2.4rem, 5vw, 3.6rem);
+  }
+  .finance-grid {
+    display: grid;
+    gap: 1.6rem;
+    align-items: center;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .finance h2 {
+    color: var(--on-copper);
+    font-size: clamp(1.7rem, 3.4vw, 2.5rem);
+  }
+  .finance p {
+    margin-top: 0.7rem;
+    font-size: 1.05rem;
+    color: var(--on-copper);
+    max-width: 56ch;
+  }
+  .finance .terms {
+    margin-top: 1rem;
+    font-family: "Spline Sans Mono", monospace;
+    font-size: 0.74rem;
+    line-height: 1.6;
+    color: var(--on-copper);
+    max-width: 62ch;
+  }
+  .finance .btn-fin {
+    background: var(--slate);
+    color: var(--on-slate);
+    border-color: var(--slate);
+  }
+  .finance .btn-fin:hover {
+    background: #000;
+    border-color: #000;
+  }
+
+  /* ---------- Verificador de código postal ---------- */
+  .zipbox {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-md);
+    padding: clamp(1.5rem, 4vw, 2.6rem);
+    max-width: 720px;
+    margin-inline: auto;
+    text-align: center;
+  }
+  .zipbox h2 {
+    font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+  }
+  .zipbox > p {
+    margin-top: 0.7rem;
+    color: var(--muted);
+  }
+  .zip-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    justify-content: center;
+    margin-top: 1.6rem;
+  }
+  .zip-input {
+    flex: 1 1 200px;
+    max-width: 260px;
+    min-height: 56px;
+    padding: 0.8rem 1.1rem;
+    border: 2px solid var(--line-strong);
+    border-radius: var(--r-md);
+    background: var(--bone);
+    color: var(--ink);
+    font-family: "Spline Sans Mono", monospace;
+    font-size: 1.15rem;
+    letter-spacing: 0.16em;
+    text-align: center;
+  }
+  .zip-input::placeholder {
+    color: var(--muted);
+    letter-spacing: 0.1em;
+  }
+  .zip-input:focus {
+    outline: none;
+    border-color: var(--copper);
+    box-shadow: 0 0 0 4px var(--copper-soft);
+  }
+  .zip-result {
+    margin-top: 1.3rem;
+    display: none;
+  }
+  .zip-result.show {
+    display: block;
+  }
+  .zip-msg {
+    display: flex;
+    gap: 0.7rem;
+    align-items: flex-start;
+    text-align: left;
+    padding: 1rem 1.2rem;
+    border-radius: var(--r-md);
+    font-size: 0.96rem;
+  }
+  .zip-msg svg {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .zip-msg.ok {
+    background: color-mix(in srgb, var(--go) 12%, transparent);
+    color: var(--ink);
+    border: 1px solid color-mix(in srgb, var(--go) 34%, transparent);
+  }
+  .zip-msg.ok svg {
+    color: var(--go);
+  }
+  .zip-msg.no {
+    background: var(--chalk-soft);
+    color: var(--ink);
+    border: 1px solid color-mix(in srgb, var(--chalk) 34%, transparent);
+  }
+  .zip-msg.no svg {
+    color: var(--chalk);
+  }
+  .zip-msg.bad {
+    background: var(--copper-soft);
+    color: var(--ink);
+    border: 1px solid color-mix(in srgb, var(--copper) 34%, transparent);
+  }
+  .zip-msg.bad svg {
+    color: var(--copper);
+  }
+  .zip-msg b {
+    font-family: "Archivo", sans-serif;
+  }
+  .zip-cities {
+    margin-top: 1.3rem;
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  /* ---------- Galería ---------- */
+  .gal-grid {
+    display: grid;
+    gap: 0.7rem;
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(min(50% - 0.35rem, 230px), 1fr)
+    );
+  }
+  .gal-item {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: var(--r-md);
+    border: 1px solid var(--line);
+    background: var(--bone-3);
+    display: grid;
+    place-items: center;
+    text-decoration: none;
+    transition:
+      transform 0.22s ease,
+      box-shadow 0.22s ease;
+  }
+  .gal-item:hover {
+    transform: scale(1.02);
+    box-shadow: var(--shadow-md);
+  }
+  .gal-ph {
+    position: absolute;
+    inset: 0;
+    background-image:
+      repeating-linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.05) 0 2px,
+        transparent 2px 26px
+      ),
+      repeating-linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.04) 0 1px,
+        transparent 1px 48px
+      );
+  }
+  .gal-cap {
+    position: relative;
+    z-index: 1;
+    font-family: "Spline Sans Mono", monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+    padding: 0.5rem;
+  }
+  .gal-item .badge {
+    position: absolute;
+    z-index: 2;
+    left: 0.6rem;
+    top: 0.6rem;
+    background: var(--surface);
+    color: var(--ink);
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.22rem 0.55rem;
+    border-radius: var(--r-sm);
+    border: 1px solid var(--line);
+  }
+
+  /* ---------- Formulario ---------- */
+  .form-shell {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+  .form-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 5px solid var(--copper);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-lg);
+    padding: clamp(1.4rem, 4vw, 2.2rem);
+  }
+  /* La tarjeta es una superficie clara dentro de una sección oscura:
+   hay que reponer los colores explícitamente o hereda el texto claro
+   de .sec-slate y queda blanco sobre blanco. */
+  .form-card h2,
+  .form-card h3 {
+    color: var(--ink);
+  }
+  .form-card h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+  .form-card p {
+    color: var(--muted);
+  }
+  .form-card > div > p {
+    margin-top: 0.6rem;
+    font-size: 0.96rem;
+  }
+  .f-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 1.6rem;
+  }
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .field.full {
+    grid-column: 1 / -1;
+  }
+  .field label {
+    font-family: "Archivo", sans-serif;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .field label .req {
+    color: var(--copper);
+  }
+  .field input,
+  .field select {
+    min-height: 52px;
+    padding: 0.7rem 0.9rem;
+    border: 1.5px solid var(--line-strong);
+    border-radius: var(--r-md);
+    background: var(--bone);
+    color: var(--ink);
+    font-family: "Public Sans", sans-serif;
+    font-size: 1rem;
+    transition:
+      border-color 0.16s ease,
+      box-shadow 0.16s ease;
+  }
+  .field select {
+    cursor: pointer;
+  }
+  .field input:focus,
+  .field select:focus {
+    outline: none;
+    border-color: var(--copper);
+    box-shadow: 0 0 0 4px var(--copper-soft);
+  }
+  .field input[aria-invalid="true"],
+  .field select[aria-invalid="true"] {
+    border-color: var(--copper);
+  }
+  .err {
+    font-size: 0.8rem;
+    color: var(--copper-text);
+    min-height: 0;
+    font-weight: 500;
+  }
+  .form-fine {
+    margin-top: 1rem;
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+  .form-fine a {
+    color: var(--chalk);
+  }
+
+  .form-ok {
+    display: none;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  .form-ok.show {
+    display: block;
+  }
+  .form-ok .tick {
+    width: 62px;
+    height: 62px;
+    margin: 0 auto 1.1rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--go) 15%, transparent);
+    color: var(--go);
+  }
+  .form-ok .tick svg {
+    width: 32px;
+    height: 32px;
+  }
+  .form-ok h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.6rem;
+  }
+  .form-ok p {
+    color: var(--muted);
+    max-width: 42ch;
+    margin-inline: auto;
+  }
+
+  .form-aside {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  .aside-item {
+    display: flex;
+    gap: 0.85rem;
+    align-items: flex-start;
+  }
+  .aside-item svg {
+    width: 22px;
+    height: 22px;
+    color: var(--copper-hi);
+    flex-shrink: 0;
+    margin-top: 3px;
+  }
+  .aside-item b {
+    display: block;
+    font-family: "Archivo", sans-serif;
+    color: var(--on-slate);
+    font-size: 1rem;
+    margin-bottom: 0.15rem;
+  }
+  .aside-item p {
+    font-size: 0.92rem;
+    color: rgba(247, 244, 239, 0.72);
+  }
+  .aside-call {
+    margin-top: 0.6rem;
+    padding: 1.2rem;
+    border: 1px solid rgba(247, 244, 239, 0.2);
+    border-radius: var(--r-lg);
+    background: rgba(247, 244, 239, 0.05);
+  }
+  .aside-call p {
+    font-size: 0.88rem;
+    color: rgba(247, 244, 239, 0.7);
+    margin-bottom: 0.8rem;
+  }
+
+  /* ---------- Pie ---------- */
+  .footer {
+    background: var(--slate);
+    color: rgba(247, 244, 239, 0.68);
+    padding-top: clamp(2.6rem, 6vw, 4rem);
+  }
+  .foot-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    padding-bottom: 2.4rem;
+  }
+  .foot-brand {
+    max-width: 34ch;
+  }
+  .foot-brand .logo-txt b {
+    color: var(--on-slate);
+  }
+  .foot-brand p {
+    margin-top: 0.9rem;
+    font-size: 0.9rem;
+  }
+  .foot-col h3 {
+    font-family: "Spline Sans Mono", monospace;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--copper-hi);
+    margin-bottom: 0.9rem;
+  }
+  .foot-col ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .foot-col a {
+    font-size: 0.92rem;
+    text-decoration: none;
+    transition: color 0.16s ease;
+  }
+  .foot-col a:hover {
+    color: var(--on-slate);
+  }
+  .foot-contact li {
+    font-size: 0.92rem;
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
+  .foot-contact svg {
+    width: 16px;
+    height: 16px;
+    color: var(--copper-hi);
+    flex-shrink: 0;
+    margin-top: 4px;
+  }
+
+  .socials {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1.2rem;
+  }
+  .socials a {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(247, 244, 239, 0.22);
+    border-radius: var(--r-md);
+    color: rgba(247, 244, 239, 0.72);
+    transition:
+      border-color 0.18s ease,
+      color 0.18s ease,
+      background-color 0.18s ease;
+  }
+  .socials a:hover {
+    border-color: var(--copper-hi);
+    color: var(--copper-hi);
+    background: rgba(226, 87, 15, 0.1);
+  }
+  .socials svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .licenses {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.4rem;
+    padding-block: 1.3rem;
+    border-top: 1px solid rgba(247, 244, 239, 0.14);
+    font-family: "Spline Sans Mono", monospace;
+    font-size: 0.72rem;
+    color: rgba(247, 244, 239, 0.5);
+    letter-spacing: 0.04em;
+  }
+  .foot-legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.4rem;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 1.2rem 1.4rem;
+    border-top: 1px solid rgba(247, 244, 239, 0.14);
+    font-size: 0.8rem;
+    color: rgba(247, 244, 239, 0.5);
+  }
+  .foot-legal nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.2rem;
+  }
+  .foot-legal a {
+    text-decoration: none;
+  }
+  .foot-legal a:hover {
+    color: var(--on-slate);
+  }
+
+  /* ---------- Barra fija móvil ---------- */
+  .mobar {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 90;
+    background: var(--surface);
+    border-top: 1px solid var(--line);
+    padding: 0.6rem var(--pad-x) calc(0.6rem + env(safe-area-inset-bottom));
+    gap: 0.6rem;
+    box-shadow: 0 -6px 22px -10px rgba(18, 24, 31, 0.3);
+  }
+  .mobar .btn {
+    flex: 1;
+    min-height: 50px;
+    font-size: 0.95rem;
+    padding-inline: 0.6rem;
+  }
+
+  /* ---------- Animaciones de entrada ---------- */
+  .reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition:
+      opacity 0.6s ease,
+      transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal.in {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (min-width: 880px) {
+    .hero-grid {
+      grid-template-columns: 1.35fr 0.8fr;
+      gap: 3.2rem;
+    }
+    .finance-grid {
+      grid-template-columns: 1.6fr auto;
+    }
+    .form-shell {
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 3rem;
+    }
+  }
+
+  @media (max-width: 940px) {
+    .nav {
+      display: none;
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100%;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      padding: 0.5rem var(--pad-x) 1rem;
+      box-shadow: var(--shadow-md);
+    }
+    .nav.open {
+      display: flex;
+    }
+    .nav a {
+      padding: 0.85rem 0.6rem;
+      border-bottom: 1px solid var(--line);
+      font-size: 1rem;
+    }
+    .masthead {
+      position: relative;
+    }
+    .burger {
+      display: flex;
+    }
+    .head-cta .btn {
+      display: none;
+    }
+  }
+
+  @media (max-width: 620px) {
+    .util-hide-sm {
+      display: none;
+    }
+    .utilbar .wrap {
+      justify-content: center;
+    }
+    .mobar {
+      display: flex;
+    }
+    body {
+      padding-bottom: 74px;
+    }
+    .f-grid {
+      grid-template-columns: 1fr;
+    }
+    .hero-cta .btn {
+      width: 100%;
+    }
+    .foot-legal {
+      justify-content: flex-start;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* ---------- Correcciones de contraste ----------
+   --muted se calibró contra --bone-3 (la superficie tintada más
+   oscura sobre la que aparece: avatares y fichas de galería).
+   En el pie vive sobre pizarra, así que ahí necesita su propio valor. */
+  .tst-av {
+    color: var(--ink);
+  }
+  .foot-brand .logo-txt span {
+    color: rgba(247, 244, 239, 0.68);
+  }
+</style>
+
+<a class="skip" href="#lead-form">Skip to free estimate form</a>
+
+<!-- ===== 1 + 2 · Sticky utility bar and header ===== -->
+<div class="stickytop" id="stickytop">
+  <div class="utilbar">
+    <div class="wrap">
+      <div class="util-left">
+        <a class="util-phone" href="tel:+18165550142" data-track="call_utilbar">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"
+            />
+          </svg>
+          (816) 555-0142
+        </a>
+        <span class="util-item util-hide-sm">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 2" />
+          </svg>
+          Storm damage? We answer 24/7
+        </span>
+      </div>
+      <a
+        class="btn btn-primary btn-sm"
+        href="#lead-form"
+        data-track="cta_utilbar"
+        >Free Roof Inspection</a
+      >
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="Ridgeline Roofing Co. — home">
+        <svg
+          class="logo-mark"
+          viewBox="0 0 40 40"
+          fill="none"
+          aria-hidden="true"
+        >
+          <rect width="40" height="40" rx="8" fill="#12181F" />
+          <path
+            d="M8 24 20 12l12 12"
+            stroke="#E2570F"
+            stroke-width="3.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M8 30 20 18l12 12"
+            stroke="#F7F4EF"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            opacity=".55"
+          />
+        </svg>
+        <span class="logo-txt">
+          <b>Ridgeline</b>
+          <span>Roofing Co.</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#why">Why Ridgeline</a>
+        <a href="#process">How It Works</a>
+        <a href="#gallery">Our Work</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+
+      <div class="head-cta">
+        <a
+          class="btn btn-primary btn-sm"
+          href="#lead-form"
+          data-track="cta_header"
+          >Get My Free Estimate</a
+        >
+        <button
+          class="burger"
+          id="burger"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav"
+          aria-label="Open menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+  <!-- ===== 3 · Hero ===== -->
+  <section class="hero" aria-labelledby="hero-h">
+    <!-- Placeholder: swap .hero-shingles for the real project photo.
+       Recommended: 1920x1200 WebP, roofline at golden hour, crew visible. -->
+    <div class="hero-shingles" aria-hidden="true"></div>
+    <div class="hero-wash" aria-hidden="true"></div>
+
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Kansas City Metro · Since 1999</span>
+          <h1 id="hero-h">
+            A roof that outlasts your <span class="u">mortgage</span>.
+          </h1>
+          <p class="hero-sub">
+            <strong>Lifetime workmanship warranty</strong> on every install —
+            not the 2-year handshake the other guys give you.
+            <strong>4,200+ Kansas City roofs</strong> replaced since 1999, and
+            Mike still walks every final inspection himself.
+          </p>
+
+          <div class="hero-cta">
+            <a
+              class="btn btn-primary btn-lg"
+              href="#lead-form"
+              data-track="cta_hero_primary"
+            >
+              Get My Free Roof Inspection
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h13M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a
+              class="btn btn-onslate btn-lg"
+              href="tel:+18165550142"
+              data-track="call_hero"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"
+                />
+              </svg>
+              (816) 555-0142
+            </a>
+          </div>
+
+          <div class="hero-micro">
+            <span
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              No-pressure, no-obligation quote</span
+            >
+            <span
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Most roofs done in one day</span
+            >
+            <span
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              We handle your insurance claim</span
+            >
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <span class="eyebrow">Limited time</span>
+          <h2>Storm season special</h2>
+          <div class="price">$0 down</div>
+          <p style="font-size: 0.95rem">
+            Plus <strong>0% APR for 18 months</strong> on approved credit.
+          </p>
+          <ul>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Free drone roof inspection ($350 value)
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Free gutter guards with full replacement
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              We meet your adjuster on site
+            </li>
+          </ul>
+          <a
+            class="btn btn-primary btn-block"
+            href="#lead-form"
+            data-track="cta_hero_card"
+            >Claim This Offer</a
+          >
+          <p class="fine">
+            Offer ends [DATE]. Financing on approved credit through a
+            third-party lender. Gutter guards with complete roof replacement
+            only.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4 · Trust bar ===== -->
+  <section class="trustbar" aria-label="Certifications and credentials">
+    <div class="wrap">
+      <p class="trust-label">Credentialed, insured, and accountable</p>
+      <div class="trust-strip">
+        <span class="trust-item"
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 3 4.5 6v5.5c0 4.4 3.1 8.3 7.5 9.5 4.4-1.2 7.5-5.1 7.5-9.5V6L12 3Z"
+            />
+            <path d="m9.2 12 2 2 3.6-3.8" />
+          </svg>
+          Manufacturer Certified</span
+        >
+        <span class="trust-item"
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="9" />
+            <path d="M8 12h8M12 8v8" />
+          </svg>
+          BBB Accredited</span
+        >
+        <span class="trust-item"
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <rect x="4" y="5" width="16" height="15" rx="2" />
+            <path d="M9 3v4M15 3v4M8 12h8M8 16h5" />
+          </svg>
+          Licensed &amp; Insured</span
+        >
+        <span class="trust-item"
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M12 3 3 8l9 5 9-5-9-5Z" />
+            <path d="m3 14 9 5 9-5" />
+          </svg>
+          OSHA Safety Trained</span
+        >
+        <span class="trust-item"
+          ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+            />
+          </svg>
+          4.9★ / 380+ Reviews</span
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5 · Services grid ===== -->
+  <section class="sec" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">What we do</span>
+        <h2 id="svc-h">One crew. Everything above your walls.</h2>
+        <p>
+          We don't subcontract. The people who quote your roof are the people
+          who install it — which is why the warranty actually means something.
+        </p>
+      </div>
+
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <span class="svc-ico" aria-hidden="true"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 11 12 4l9 7" />
+              <path d="M5 10v9h14v-9" />
+              <path d="M9 19v-5h6v5" /></svg
+          ></span>
+          <h3>Full Roof Replacement</h3>
+          <p>
+            Tear-off to final nail in <strong>a single day</strong> on most
+            homes. Architectural shingles, synthetic underlayment, new flashing
+            — no shortcuts hidden under the surface.
+          </p>
+          <a class="svc-link" href="#lead-form"
+            >Get my replacement quote
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h13M13 6l6 6-6 6" /></svg
+          ></a>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-ico" aria-hidden="true"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M19 5 5 19" />
+              <path d="M14 4h6v6" />
+              <path d="M8.5 8.5 4 13l7 7 4.5-4.5" /></svg
+          ></span>
+          <h3>Storm &amp; Hail Damage</h3>
+          <p>
+            Hail hits Kansas City every spring. We document the damage,
+            <strong>meet your adjuster on the roof</strong>, and fight for the
+            full scope your policy owes you.
+          </p>
+          <a class="svc-link" href="#lead-form"
+            >Start my claim inspection
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h13M13 6l6 6-6 6" /></svg
+          ></a>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-ico" aria-hidden="true"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 8h16l-2 5H6L4 8Z" />
+              <path d="M6 13v6" />
+              <path d="M18 13v6" />
+              <path d="M2 8h20" /></svg
+          ></span>
+          <h3>Gutters &amp; Downspouts</h3>
+          <p>
+            Seamless 6-inch aluminum, formed on your driveway. Because a perfect
+            roof still rots the fascia if the water has nowhere to go.
+          </p>
+          <a class="svc-link" href="#lead-form"
+            >Price my gutters
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h13M13 6l6 6-6 6" /></svg
+          ></a>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-ico" aria-hidden="true"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 12h4l2-6 4 12 2-6h6" /></svg
+          ></span>
+          <h3>Leak Repair</h3>
+          <p>
+            Same-week emergency tarping and permanent repair. We find the actual
+            entry point — <strong>usually nowhere near the stain</strong> on
+            your ceiling.
+          </p>
+          <a class="svc-link" href="#lead-form"
+            >Stop my leak
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h13M13 6l6 6-6 6" /></svg
+          ></a>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-ico" aria-hidden="true"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"
+              />
+              <circle cx="12" cy="12" r="3.5" /></svg
+          ></span>
+          <h3>Attic Ventilation</h3>
+          <p>
+            Most KC attics are starved for airflow, which cooks shingles from
+            underneath. We fix the ventilation math,
+            <strong>not just the surface</strong>.
+          </p>
+          <a class="svc-link" href="#lead-form"
+            >Check my ventilation
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h13M13 6l6 6-6 6" /></svg
+          ></a>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc-ico" aria-hidden="true"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="4" width="18" height="16" rx="2" />
+              <path d="M3 9h18" />
+              <path d="M8 14h8" /></svg
+          ></span>
+          <h3>Siding &amp; Trim</h3>
+          <p>
+            Hail rarely stops at the roofline. We replace matching siding and
+            wrap the trim so the whole elevation looks like it was done at once
+            — because it was.
+          </p>
+          <a class="svc-link" href="#lead-form"
+            >Quote my siding
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h13M13 6l6 6-6 6" /></svg
+          ></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6 · Why us + animated counters ===== -->
+  <section class="sec sec-slate" id="why" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Why Ridgeline</span>
+        <h2 id="why-h">Four reasons your neighbors stopped shopping around.</h2>
+        <p>
+          Roofing has a reputation problem, and it's earned. Here's what we do
+          differently — all of it verifiable before you sign anything.
+        </p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-col reveal">
+          <span class="why-ico" aria-hidden="true"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M12 3 4.5 6v5.5c0 4.4 3.1 8.3 7.5 9.5 4.4-1.2 7.5-5.1 7.5-9.5V6L12 3Z"
+              />
+              <path d="m9.2 12 2 2 3.6-3.8" /></svg
+          ></span>
+          <h3>Lifetime workmanship warranty</h3>
+          <ul>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Covers labor for as long as you own the home
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Transfers once to the next buyer, free
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Written into the contract, not a brochure
+            </li>
+          </ul>
+        </div>
+
+        <div class="why-col reveal">
+          <span class="why-ico" aria-hidden="true"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="9" cy="8" r="3.2" />
+              <path d="M3 20a6 6 0 0 1 12 0" />
+              <path d="M17 11h4M19 9v4" /></svg
+          ></span>
+          <h3>Our own crews, never subs</h3>
+          <ul>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              W-2 employees, background checked
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Same foreman from quote to cleanup
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Magnetic nail sweep before we leave
+            </li>
+          </ul>
+        </div>
+
+        <div class="why-col reveal">
+          <span class="why-ico" aria-hidden="true"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 10h18" />
+              <path d="M7 15h4" /></svg
+          ></span>
+          <h3>We fight your insurance for you</h3>
+          <ul>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Full photo documentation of every slope
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              We meet the adjuster in person
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Supplement filed when the scope falls short
+            </li>
+          </ul>
+        </div>
+
+        <div class="why-col reveal">
+          <span class="why-ico" aria-hidden="true"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 2v20" />
+              <path
+                d="M17 6.5c0-2-2.2-3-5-3s-5 .9-5 2.8c0 4.3 10 2.2 10 6.4 0 2-2.2 3.1-5 3.1s-5-1-5-3"
+              /></svg
+          ></span>
+          <h3>Real numbers, up front</h3>
+          <ul>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Line-item quote, no vague "allowances"
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Price holds for 30 days, in writing
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Nothing due until the job passes inspection
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="counters" id="counters">
+        <div class="counter">
+          <div class="n" data-count="26" data-suffix="">0</div>
+          <span class="l">Years in business</span>
+        </div>
+        <div class="counter">
+          <div class="n" data-count="4200" data-suffix="+">0</div>
+          <span class="l">Roofs replaced</span>
+        </div>
+        <div class="counter">
+          <div class="n" data-count="1800" data-suffix="+">0</div>
+          <span class="l">Insurance claims won</span>
+        </div>
+        <div class="counter">
+          <div class="n" data-count="4.9" data-decimals="1" data-suffix="★">
+            0
+          </div>
+          <span class="l">Average rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 7 · Process ===== -->
+  <section class="sec" id="process" aria-labelledby="proc-h">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">How it works</span>
+        <h2 id="proc-h">Three steps. Two weeks. One day on your roof.</h2>
+        <p>
+          No four-hour sales presentation. No "let me call my manager." Here is
+          literally the whole process.
+        </p>
+      </div>
+
+      <div class="steps">
+        <article class="step reveal">
+          <span class="step-n">1</span>
+          <h3>Free inspection</h3>
+          <p>
+            We fly the drone, walk the roof, and photograph every slope. You get
+            a <strong>written report with the photos</strong> — whether you hire
+            us or not.
+          </p>
+          <span class="when">Day 1 · About 45 minutes</span>
+        </article>
+
+        <article class="step reveal">
+          <span class="step-n">2</span>
+          <h3>Line-item quote &amp; schedule</h3>
+          <p>
+            A real number, itemized, valid 30 days. If insurance is involved,
+            <strong>we file it and meet your adjuster</strong>. You pick the
+            install date.
+          </p>
+          <span class="when">Day 2–10 · No deposit yet</span>
+        </article>
+
+        <article class="step reveal">
+          <span class="step-n">3</span>
+          <h3>Install &amp; final walk</h3>
+          <p>
+            Crew arrives at 7am, tear-off to cleanup in
+            <strong>one day on most homes</strong>. Mike walks the final
+            inspection with you before you pay a dollar.
+          </p>
+          <span class="when">Install day · Payment after</span>
+        </article>
+      </div>
+
+      <div style="text-align: center; margin-top: 2.6rem">
+        <a
+          class="btn btn-primary btn-lg"
+          href="#lead-form"
+          data-track="cta_process"
+          >Book My Free Inspection</a
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 8 · Testimonials ===== -->
+  <section class="sec sec-bone2" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">What neighbors say</span>
+        <h2 id="rev-h">380+ reviews. Read the one-stars too.</h2>
+        <div class="rating-badge" style="margin-top: 1.6rem">
+          <span class="score">4.9</span>
+          <span class="meta">
+            <span class="stars" role="img" aria-label="4.9 out of 5 stars">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+                />
+              </svg>
+            </span>
+            <br />Across Google, BBB and Angi
+          </span>
+        </div>
+      </div>
+
+      <div class="tst-grid">
+        <article class="tst reveal">
+          <span class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+          </span>
+          <blockquote>
+            "State Farm came back with half of what the job actually cost.
+            Ridgeline filed the supplement, met the adjuster on my roof, and
+            <strong>got the full scope approved in nine days</strong>. I would
+            have just taken the first check."
+          </blockquote>
+          <div class="tst-who">
+            <span class="tst-av" aria-hidden="true">DR</span>
+            <span><b>Denise R.</b><span>Overland Park, KS</span></span>
+            <span class="tst-tag">Verified</span>
+          </div>
+        </article>
+
+        <article class="tst reveal">
+          <span class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+          </span>
+          <blockquote>
+            "Three companies quoted us. Two wanted a signature that night.
+            Ridgeline handed us the photos and said
+            <strong>take your time</strong>. Crew showed at 7, gone by 6, and I
+            haven't found a single nail in the yard."
+          </blockquote>
+          <div class="tst-who">
+            <span class="tst-av" aria-hidden="true">MT</span>
+            <span><b>Marcus T.</b><span>Lee's Summit, MO</span></span>
+            <span class="tst-tag">Verified</span>
+          </div>
+        </article>
+
+        <article class="tst reveal">
+          <span class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"
+              />
+            </svg>
+          </span>
+          <blockquote>
+            "Our 1962 ranch had three layers and rotted decking nobody else
+            caught. They showed me the photos,
+            <strong>quoted the decking separately</strong> instead of burying
+            it, and the number didn't move at the end."
+          </blockquote>
+          <div class="tst-who">
+            <span class="tst-av" aria-hidden="true">SK</span>
+            <span><b>Sandra K.</b><span>Liberty, MO</span></span>
+            <span class="tst-tag">Verified</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 9 · Financing / offer banner ===== -->
+  <section class="finance" aria-labelledby="fin-h">
+    <div class="wrap">
+      <div class="finance-grid">
+        <div>
+          <span class="eyebrow" style="color: inherit"
+            >Financing available</span
+          >
+          <h2 id="fin-h">$0 down. 0% APR for 18 months.</h2>
+          <p>
+            A new roof averages <strong>$11,000–$18,000</strong> in the KC
+            metro. Approved applicants pay nothing up front and nothing in
+            interest for a year and a half — around
+            <strong>$340/month</strong> on a typical replacement.
+          </p>
+          <p class="terms">
+            On approved credit through a third-party lender. Example based on
+            $12,000 financed over 18 months at 0% APR. Rates and terms vary by
+            credit profile; not all applicants qualify. Ridgeline Roofing Co. is
+            not a lender.
+          </p>
+        </div>
+        <div>
+          <a
+            class="btn btn-fin btn-lg btn-block"
+            href="#lead-form"
+            data-track="cta_financing"
+            >See If I Prequalify</a
+          >
+          <p
+            style="
+              margin-top: 0.8rem;
+              font-size: 0.82rem;
+              text-align: center;
+              color: var(--on-copper);
+            "
+          >
+            Soft check · Won't affect your credit score
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 10 · ZIP / service-area check ===== -->
+  <section class="sec" id="zipcheck" aria-labelledby="zip-h">
+    <div class="wrap">
+      <div class="zipbox reveal">
+        <span class="eyebrow" style="justify-content: center"
+          >Service area</span
+        >
+        <h2 id="zip-h" style="margin-top: 0.7rem">Do we cover your street?</h2>
+        <p>
+          We install across the Kansas City metro on both sides of the state
+          line. Check before you fill out anything.
+        </p>
+
+        <form class="zip-form" id="zip-form" novalidate>
+          <label
+            class="visually-hidden"
+            for="zip"
+            style="
+              position: absolute;
+              width: 1px;
+              height: 1px;
+              overflow: hidden;
+              clip: rect(0 0 0 0);
+              white-space: nowrap;
+            "
+            >Your ZIP code</label
+          >
+          <input
+            class="zip-input"
+            id="zip"
+            name="zip"
+            type="text"
+            inputmode="numeric"
+            pattern="[0-9]*"
+            maxlength="5"
+            placeholder="66062"
+            autocomplete="postal-code"
+            aria-describedby="zip-result"
+          />
+          <button class="btn btn-primary" type="submit">Check My Area</button>
+        </form>
+
+        <div
+          class="zip-result"
+          id="zip-result"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <p class="zip-cities">
+          <strong>We serve:</strong> Kansas City · Overland Park · Olathe ·
+          Lee's Summit · Independence · Blue Springs · Liberty · Shawnee ·
+          Lenexa · Leawood · Gladstone · Raytown · Grandview · Belton ·
+          Parkville
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 11 · Gallery teaser ===== -->
+  <section class="sec sec-bone2" id="gallery" aria-labelledby="gal-h">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">Recent work</span>
+        <h2 id="gal-h">Roofs we finished this season.</h2>
+        <p>
+          Every photo is a real Ridgeline job in the KC metro — address on
+          request.
+        </p>
+      </div>
+
+      <!-- Placeholder tiles: replace each .gal-item's inner markup with
+         <img src="..." alt="..." loading="lazy" width="800" height="600"> -->
+      <div class="gal-grid">
+        <a class="gal-item reveal" href="#gallery-full"
+          ><span class="gal-ph" aria-hidden="true"></span
+          ><span class="badge">Roof</span
+          ><span class="gal-cap"
+            >Project photo 1<br />Overland Park · Architectural shingle</span
+          ></a
+        >
+        <a class="gal-item reveal" href="#gallery-full"
+          ><span class="gal-ph" aria-hidden="true"></span
+          ><span class="badge">Hail</span
+          ><span class="gal-cap"
+            >Project photo 2<br />Olathe · Insurance replacement</span
+          ></a
+        >
+        <a class="gal-item reveal" href="#gallery-full"
+          ><span class="gal-ph" aria-hidden="true"></span
+          ><span class="badge">Roof</span
+          ><span class="gal-cap"
+            >Project photo 3<br />Lee's Summit · Standing seam metal</span
+          ></a
+        >
+        <a class="gal-item reveal" href="#gallery-full"
+          ><span class="gal-ph" aria-hidden="true"></span
+          ><span class="badge">Gutters</span
+          ><span class="gal-cap"
+            >Project photo 4<br />Liberty · Seamless 6-inch</span
+          ></a
+        >
+        <a class="gal-item reveal" href="#gallery-full"
+          ><span class="gal-ph" aria-hidden="true"></span
+          ><span class="badge">Roof</span
+          ><span class="gal-cap"
+            >Project photo 5<br />Leawood · Designer shingle</span
+          ></a
+        >
+        <a class="gal-item reveal" href="#gallery-full"
+          ><span class="gal-ph" aria-hidden="true"></span
+          ><span class="badge">Siding</span
+          ><span class="gal-cap"
+            >Project photo 6<br />Shawnee · Full elevation</span
+          ></a
+        >
+        <a class="gal-item reveal" href="#gallery-full"
+          ><span class="gal-ph" aria-hidden="true"></span
+          ><span class="badge">Repair</span
+          ><span class="gal-cap"
+            >Project photo 7<br />Blue Springs · Leak repair</span
+          ></a
+        >
+        <a class="gal-item reveal" href="#gallery-full"
+          ><span class="gal-ph" aria-hidden="true"></span
+          ><span class="badge">Roof</span
+          ><span class="gal-cap"
+            >Project photo 8<br />Parkville · Tear-off &amp; decking</span
+          ></a
+        >
+      </div>
+
+      <div style="text-align: center; margin-top: 2rem">
+        <a class="btn btn-outline" id="gallery-full" href="#gallery"
+          >See all 240+ projects</a
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 12 · Lead capture form ===== -->
+  <section class="sec sec-slate" id="lead-form" aria-labelledby="form-h">
+    <div class="wrap">
+      <div class="form-shell">
+        <div class="form-card">
+          <div id="form-live">
+            <span class="eyebrow">Free estimate</span>
+            <h2 id="form-h" style="margin-top: 0.7rem">
+              Get your free roof inspection
+            </h2>
+            <p>
+              Six fields. No sales call marathon — we text you a time window and
+              show up.
+            </p>
+
+            <form id="lead" novalidate>
+              <div class="f-grid">
+                <div class="field">
+                  <label for="fname"
+                    >First name
+                    <span class="req" aria-hidden="true">*</span></label
+                  >
+                  <input
+                    id="fname"
+                    name="fname"
+                    type="text"
+                    autocomplete="given-name"
+                    required
+                    aria-required="true"
+                    aria-describedby="e-fname"
+                  />
+                  <span class="err" id="e-fname"></span>
+                </div>
+
+                <div class="field">
+                  <label for="lname"
+                    >Last name
+                    <span class="req" aria-hidden="true">*</span></label
+                  >
+                  <input
+                    id="lname"
+                    name="lname"
+                    type="text"
+                    autocomplete="family-name"
+                    required
+                    aria-required="true"
+                    aria-describedby="e-lname"
+                  />
+                  <span class="err" id="e-lname"></span>
+                </div>
+
+                <div class="field">
+                  <label for="email"
+                    >Email <span class="req" aria-hidden="true">*</span></label
+                  >
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    required
+                    aria-required="true"
+                    aria-describedby="e-email"
+                  />
+                  <span class="err" id="e-email"></span>
+                </div>
+
+                <div class="field">
+                  <label for="phone"
+                    >Phone <span class="req" aria-hidden="true">*</span></label
+                  >
+                  <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    inputmode="tel"
+                    autocomplete="tel"
+                    placeholder="(816) 555-0142"
+                    required
+                    aria-required="true"
+                    aria-describedby="e-phone"
+                  />
+                  <span class="err" id="e-phone"></span>
+                </div>
+
+                <div class="field">
+                  <label for="fzip"
+                    >ZIP code
+                    <span class="req" aria-hidden="true">*</span></label
+                  >
+                  <input
+                    id="fzip"
+                    name="zip"
+                    type="text"
+                    inputmode="numeric"
+                    pattern="[0-9]*"
+                    maxlength="5"
+                    autocomplete="postal-code"
+                    required
+                    aria-required="true"
+                    aria-describedby="e-fzip"
+                  />
+                  <span class="err" id="e-fzip"></span>
+                </div>
+
+                <div class="field">
+                  <label for="service"
+                    >Service needed
+                    <span class="req" aria-hidden="true">*</span></label
+                  >
+                  <select
+                    id="service"
+                    name="service"
+                    required
+                    aria-required="true"
+                    aria-describedby="e-service"
+                  >
+                    <option value="">Choose one…</option>
+                    <option>Full roof replacement</option>
+                    <option>Storm or hail damage claim</option>
+                    <option>Leak repair</option>
+                    <option>Gutters &amp; downspouts</option>
+                    <option>Siding &amp; trim</option>
+                    <option>Not sure — please inspect</option>
+                  </select>
+                  <span class="err" id="e-service"></span>
+                </div>
+              </div>
+
+              <button
+                class="btn btn-primary btn-lg btn-block"
+                type="submit"
+                style="margin-top: 1.4rem"
+              >
+                Get My Free Inspection
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h13M13 6l6 6-6 6" />
+                </svg>
+              </button>
+
+              <p class="form-fine">
+                By submitting, you agree we may contact you by phone, text or
+                email about your estimate. Message and data rates may apply.
+                Reply STOP to opt out. See our
+                <a href="#privacy">Privacy Policy</a>.
+              </p>
+            </form>
+          </div>
+
+          <div class="form-ok" id="form-ok" role="status" aria-live="polite">
+            <div class="tick" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+            </div>
+            <h3>You're on the schedule.</h3>
+            <p>
+              We'll text you within one business hour to lock in your inspection
+              window. If it's urgent, call
+              <a
+                href="tel:+18165550142"
+                style="color: var(--copper); font-weight: 600"
+                >(816) 555-0142</a
+              >
+              and ask for Mike.
+            </p>
+          </div>
+        </div>
+
+        <aside class="form-aside">
+          <div class="aside-item">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 2" />
+            </svg>
+            <div>
+              <b>We reply in under an hour</b>
+              <p>
+                During business hours, 7am–7pm Monday through Saturday. Storm
+                emergencies, any time.
+              </p>
+            </div>
+          </div>
+          <div class="aside-item">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 3 4.5 6v5.5c0 4.4 3.1 8.3 7.5 9.5 4.4-1.2 7.5-5.1 7.5-9.5V6L12 3Z"
+              />
+            </svg>
+            <div>
+              <b>Zero obligation</b>
+              <p>
+                You keep the inspection report and photos even if you hire
+                someone else. That's the whole offer.
+              </p>
+            </div>
+          </div>
+          <div class="aside-item">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 20h16" />
+              <path d="M6 20V9l6-5 6 5v11" />
+              <path d="M10 20v-6h4v6" />
+            </svg>
+            <div>
+              <b>Your roof, not a template</b>
+              <p>
+                We price the decking, ventilation and flashing your house
+                actually needs — itemized, so you can see it.
+              </p>
+            </div>
+          </div>
+
+          <div class="aside-call">
+            <p>Rather just talk to a human?</p>
+            <a
+              class="btn btn-onslate btn-block"
+              href="tel:+18165550142"
+              data-track="call_form"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"
+                />
+              </svg>
+              (816) 555-0142
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== 13 · Footer ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <svg
+            class="logo-mark"
+            viewBox="0 0 40 40"
+            fill="none"
+            aria-hidden="true"
+          >
+            <rect width="40" height="40" rx="8" fill="#1B242E" />
+            <path
+              d="M8 24 20 12l12 12"
+              stroke="#E2570F"
+              stroke-width="3.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M8 30 20 18l12 12"
+              stroke="#F7F4EF"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              opacity=".55"
+            />
+          </svg>
+          <span class="logo-txt"><b>Ridgeline</b><span>Roofing Co.</span></span>
+        </a>
+        <p>
+          Family-owned roofing contractor serving the Kansas City metro on both
+          sides of the state line since 1999. Lifetime workmanship warranty on
+          every install.
+        </p>
+        <div class="socials">
+          <a href="#facebook" aria-label="Ridgeline Roofing on Facebook"
+            ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1Z"
+              /></svg
+          ></a>
+          <a href="#instagram" aria-label="Ridgeline Roofing on Instagram"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="3.8" />
+              <circle
+                cx="17.2"
+                cy="6.8"
+                r="1.2"
+                fill="currentColor"
+                stroke="none"
+              /></svg
+          ></a>
+          <a href="#youtube" aria-label="Ridgeline Roofing on YouTube"
+            ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M21.6 7.2c-.2-1-.9-1.7-1.9-1.9C18 5 12 5 12 5s-6 0-7.7.3c-1 .2-1.7.9-1.9 1.9C2 9 2 12 2 12s0 3 .4 4.8c.2 1 .9 1.7 1.9 1.9C6 19 12 19 12 19s6 0 7.7-.3c1-.2 1.7-.9 1.9-1.9.4-1.8.4-4.8.4-4.8s0-3-.4-4.8ZM10 15V9l5 3-5 3Z"
+              /></svg
+          ></a>
+          <a href="#google" aria-label="Ridgeline Roofing on Google"
+            ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 11v2.8h4a3.9 3.9 0 0 1-4 3.1 5 5 0 1 1 3.3-8.7l2.1-2.1A8 8 0 1 0 20 12c0-.4 0-.7-.1-1H12Z"
+              /></svg
+          ></a>
+        </div>
+      </div>
+
+      <nav class="foot-col" aria-label="Services">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#services">Roof Replacement</a></li>
+          <li><a href="#services">Storm &amp; Hail Damage</a></li>
+          <li><a href="#services">Leak Repair</a></li>
+          <li><a href="#services">Gutters &amp; Downspouts</a></li>
+          <li><a href="#services">Attic Ventilation</a></li>
+          <li><a href="#services">Siding &amp; Trim</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Company">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#why">About Ridgeline</a></li>
+          <li><a href="#gallery">Our Work</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#process">How It Works</a></li>
+          <li><a href="#careers">Careers — We're Hiring</a></li>
+          <li><a href="#zipcheck">Service Area</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Resources">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#financing">Financing Options</a></li>
+          <li><a href="#insurance">Insurance Claim Guide</a></li>
+          <li><a href="#warranty">Warranty Details</a></li>
+          <li><a href="#faq">Roofing FAQ</a></li>
+          <li><a href="#blog">Storm Alerts &amp; Blog</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot-col">
+        <h3>Contact</h3>
+        <ul class="foot-contact">
+          <li>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"
+              />
+            </svg>
+            <a href="tel:+18165550142" style="text-decoration: none"
+              >(816) 555-0142</a
+            >
+          </li>
+          <li>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg>
+            <a href="mailto:hello@example.com" style="text-decoration: none"
+              >hello@example.com</a
+            >
+          </li>
+          <li>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" />
+              <circle cx="12" cy="10" r="2.6" />
+            </svg>
+            [STREET ADDRESS]<br />Kansas City, MO [ZIP]
+          </li>
+          <li>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 2" />
+            </svg>
+            Mon–Sat 7am–7pm<br />Storm emergencies 24/7
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="licenses">
+      <span>MO Contractor Lic. #[NUMBER]</span>
+      <span>KS Contractor Lic. #[NUMBER]</span>
+      <span>Fully Insured — GL &amp; Workers' Comp</span>
+      <span>EPA Lead-Safe Certified Firm #[NUMBER]</span>
+    </div>
+
+    <div class="foot-legal">
+      <span>© 2026 Ridgeline Roofing Co. All rights reserved.</span>
+      <nav aria-label="Legal">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+        <a href="#accessibility">Accessibility</a>
+        <a href="#sms">SMS Terms</a>
+        <a href="#sitemap">Sitemap</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile sticky action bar -->
+<div class="mobar" aria-label="Quick actions">
+  <a class="btn btn-outline" href="tel:+18165550142" data-track="call_mobar">
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      aria-hidden="true"
+    >
+      <path
+        d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"
+      />
+    </svg>
+    Call Now
+  </a>
+  <a class="btn btn-primary" href="#lead-form" data-track="cta_mobar"
+    >Free Estimate</a
+  >
+</div>
+
+<script>
+  (function () {
+    "use strict";
+
+    var reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+
+    /* ---------- Sticky bar: collapse the utility row once you scroll ---------- */
+    var stickytop = document.getElementById("stickytop");
+    var lastY = 0;
+    window.addEventListener(
+      "scroll",
+      function () {
+        var y = window.scrollY;
+        if (y > 220 && y > lastY) stickytop.classList.add("compact");
+        else if (y < 120 || y < lastY - 8)
+          stickytop.classList.remove("compact");
+        lastY = y;
+      },
+      { passive: true },
+    );
+
+    /* ---------- Mobile nav ---------- */
+    var burger = document.getElementById("burger");
+    var nav = document.getElementById("nav");
+    burger.addEventListener("click", function () {
+      var open = burger.getAttribute("aria-expanded") === "true";
+      burger.setAttribute("aria-expanded", String(!open));
+      burger.setAttribute("aria-label", open ? "Open menu" : "Close menu");
+      nav.classList.toggle("open", !open);
+    });
+    nav.addEventListener("click", function (e) {
+      if (e.target.tagName === "A") {
+        nav.classList.remove("open");
+        burger.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    /* ---------- Scroll reveal ---------- */
+    var revealables = document.querySelectorAll(".reveal");
+    if (reduceMotion || !("IntersectionObserver" in window)) {
+      revealables.forEach(function (el) {
+        el.classList.add("in");
+      });
+    } else {
+      var revealObs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("in");
+              revealObs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15, rootMargin: "0px 0px -40px 0px" },
+      );
+      revealables.forEach(function (el) {
+        revealObs.observe(el);
+      });
+    }
+
+    /* ---------- Animated stat counters ---------- */
+    function runCounter(el) {
+      var target = parseFloat(el.dataset.count);
+      var decimals = parseInt(el.dataset.decimals || "0", 10);
+      var suffix = el.dataset.suffix || "";
+      var duration = 1500;
+      var start = null;
+
+      function paint(value) {
+        el.textContent =
+          value.toLocaleString("en-US", {
+            minimumFractionDigits: decimals,
+            maximumFractionDigits: decimals,
+          }) + suffix;
+      }
+
+      if (reduceMotion) {
+        paint(target);
+        return;
+      }
+
+      function frame(now) {
+        if (start === null) start = now;
+        var p = Math.min((now - start) / duration, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        paint(target * eased);
+        if (p < 1) requestAnimationFrame(frame);
+        else paint(target);
+      }
+      requestAnimationFrame(frame);
+    }
+
+    var counterBlock = document.getElementById("counters");
+    if (counterBlock) {
+      if (!("IntersectionObserver" in window)) {
+        counterBlock.querySelectorAll("[data-count]").forEach(runCounter);
+      } else {
+        var countObs = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target
+                  .querySelectorAll("[data-count]")
+                  .forEach(runCounter);
+                countObs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.35 },
+        );
+        countObs.observe(counterBlock);
+      }
+    }
+
+    /* ---------- Service-area check ----------
+     ZIP prefixes for the Kansas City metro.
+     MO 640xx/641xx · KS 660xx/661xx/662xx = standard service area.
+     The EDGE list is where we'll travel for larger jobs. */
+    var AREA_CORE = ["640", "641", "660", "661", "662"];
+    var AREA_EDGE = ["644", "645", "646", "650", "664", "665", "666"];
+
+    var zipForm = document.getElementById("zip-form");
+    var zipInput = document.getElementById("zip");
+    var zipResult = document.getElementById("zip-result");
+
+    var ICON_OK =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-4.8"/></svg>';
+    var ICON_INFO =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></svg>';
+    var ICON_WARN =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.5 2.8 20h18.4L12 4.5Z"/><path d="M12 10v4M12 17.3v.1"/></svg>';
+
+    function showZip(kind, icon, html) {
+      zipResult.innerHTML =
+        '<div class="zip-msg ' +
+        kind +
+        '">' +
+        icon +
+        "<div>" +
+        html +
+        "</div></div>";
+      zipResult.classList.add("show");
+    }
+
+    zipForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var zip = (zipInput.value || "").trim();
+
+      if (!/^\d{5}$/.test(zip)) {
+        showZip(
+          "bad",
+          ICON_WARN,
+          "<b>That ZIP doesn't look right.</b><br>Enter all five digits — for example, 66062.",
+        );
+        zipInput.focus();
+        return;
+      }
+
+      var prefix = zip.slice(0, 3);
+
+      if (AREA_CORE.indexOf(prefix) !== -1) {
+        showZip(
+          "ok",
+          ICON_OK,
+          "<b>Yes — " +
+            zip +
+            " is in our service area.</b><br>" +
+            "We install here every week. Grab a free inspection below and we'll text you a time window." +
+            '<div style="margin-top:.9rem;"><a class="btn btn-primary btn-sm" href="#lead-form">Book My Free Inspection</a></div>',
+        );
+        var formZip = document.getElementById("fzip");
+        if (formZip) formZip.value = zip;
+      } else if (AREA_EDGE.indexOf(prefix) !== -1) {
+        showZip(
+          "no",
+          ICON_INFO,
+          "<b>" +
+            zip +
+            " is just outside our standard area.</b><br>" +
+            "We still travel there for full replacements — it depends on our schedule that week. Fastest answer is a phone call." +
+            '<div style="margin-top:.9rem;"><a class="btn btn-primary btn-sm" href="tel:+18165550142">Call (816) 555-0142</a></div>',
+        );
+      } else {
+        showZip(
+          "no",
+          ICON_INFO,
+          "<b>We don't cover " +
+            zip +
+            " — and we won't pretend otherwise.</b><br>" +
+            "Ridgeline installs in the Kansas City metro only. Call us anyway and we'll point you to a contractor in your area we'd put our own name behind." +
+            '<div style="margin-top:.9rem;"><a class="btn btn-outline btn-sm" href="tel:+18165550142">Get a referral</a></div>',
+        );
+      }
+    });
+
+    zipInput.addEventListener("input", function () {
+      zipInput.value = zipInput.value.replace(/\D/g, "").slice(0, 5);
+    });
+
+    /* ---------- Lead form ---------- */
+    var lead = document.getElementById("lead");
+    var formLive = document.getElementById("form-live");
+    var formOk = document.getElementById("form-ok");
+    var phone = document.getElementById("phone");
+    var fzip = document.getElementById("fzip");
+
+    phone.addEventListener("input", function () {
+      var d = phone.value.replace(/\D/g, "").slice(0, 10);
+      phone.value =
+        d.length > 6
+          ? "(" + d.slice(0, 3) + ") " + d.slice(3, 6) + "-" + d.slice(6)
+          : d.length > 3
+            ? "(" + d.slice(0, 3) + ") " + d.slice(3)
+            : d.length > 0
+              ? "(" + d
+              : "";
+    });
+
+    fzip.addEventListener("input", function () {
+      fzip.value = fzip.value.replace(/\D/g, "").slice(0, 5);
+    });
+
+    var RULES = {
+      fname: {
+        msg: "Enter your first name.",
+        test: function (v) {
+          return v.length > 0;
+        },
+      },
+      lname: {
+        msg: "Enter your last name.",
+        test: function (v) {
+          return v.length > 0;
+        },
+      },
+      email: {
+        msg: "Enter a valid email, like you@email.com.",
+        test: function (v) {
+          return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+        },
+      },
+      phone: {
+        msg: "Enter a 10-digit phone number.",
+        test: function (v) {
+          return v.replace(/\D/g, "").length === 10;
+        },
+      },
+      zip: {
+        msg: "Enter your 5-digit ZIP code.",
+        test: function (v) {
+          return /^\d{5}$/.test(v);
+        },
+      },
+      service: {
+        msg: "Pick the service you need.",
+        test: function (v) {
+          return v.length > 0;
+        },
+      },
+    };
+
+    function fieldError(input, message) {
+      var box = document.getElementById("e-" + input.id);
+      if (box) box.textContent = message || "";
+      input.setAttribute("aria-invalid", message ? "true" : "false");
+    }
+
+    lead.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var firstBad = null;
+      var payload = {};
+
+      Object.keys(RULES).forEach(function (name) {
+        var input = lead.elements[name];
+        var value = (input.value || "").trim();
+        payload[name] = value;
+        if (!RULES[name].test(value)) {
+          fieldError(input, RULES[name].msg);
+          if (!firstBad) firstBad = input;
+        } else {
+          fieldError(input, "");
+        }
+      });
+
+      if (firstBad) {
+        firstBad.focus();
+        return;
+      }
+
+      /* TODO for integration: POST `payload` to the CRM endpoint here,
+       then fire the conversion event. Success state is shown either way
+       so a network failure never traps the visitor on a dead form. */
+      console.log("Lead captured:", payload);
+
+      formLive.style.display = "none";
+      formOk.classList.add("show");
+      formOk.scrollIntoView({
+        behavior: reduceMotion ? "auto" : "smooth",
+        block: "center",
+      });
+    });
+
+    /* Clear a field's error as soon as it becomes valid */
+    Object.keys(RULES).forEach(function (name) {
+      var input = lead.elements[name];
+      input.addEventListener("blur", function () {
+        var v = (input.value || "").trim();
+        if (v && RULES[name].test(v)) fieldError(input, "");
+      });
+    });
+
+    /* ---------- Conversion tracking hooks ---------- */
+    document.querySelectorAll("[data-track]").forEach(function (el) {
+      el.addEventListener("click", function () {
+        /* Swap for gtag / fbq / dataLayer.push in production. */
+        console.log("track:", el.dataset.track);
+      });
+    });
+  })();
+</script>
